@@ -21,7 +21,7 @@ Persian RTL support is a first-class citizen in everything I ship, not a patch a
 | Project | What it is | Status |
 |---|---|---|
 | **Antigravity Quick Switcher** | Native C++20 / Win32 account switcher and quota monitor for Google Antigravity IDE. Local-first, careful state handling, backups and rollback. | In development |
-| [**SubHardener**](https://github.com/itsatnorz/SubHardener) | Desktop app for hardcoding Persian subtitles into video. | [v1.0.0](https://github.com/itsatnorz/SubHardener/releases/tag/v1.0.0) 🦆 |
+| [**SubHardener**](https://github.com/itsatnorz/SubHardener) | Desktop app for hardcoding Persian subtitles into video. | [v1.1.0](https://github.com/itsatnorz/SubHardener/releases/tag/v1.1.0) 🦆 |
 
 ### How I work
 
