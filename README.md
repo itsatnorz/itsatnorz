@@ -1,12 +1,12 @@
 <div align="center">
 
-# Ata
+<img src="assets/mars-header.svg" alt="Ata · itsatnorz — Small desktop tools, built honest · Shipping from Mars" width="900">
 
-**Small desktop tools, built honest.**
+<br>
 
-`C++20` · `Win32` · `Rust` · `Tauri` · `GitHub Actions`
+`C++20` · `Win32` · `Rust` · `Tauri` · `Python` · `GitHub Actions`
 
-Shipping from **Mars** 🪐 — latency is fine, the coffee is the problem.
+Shipping from **Mars** 🪐 — latency is fine, the coffee is the problem. · [itsatnorz.github.io](https://itsatnorz.github.io/)
 
 </div>
 
@@ -21,7 +21,7 @@ Persian RTL support is a first-class citizen in everything I ship, not a patch a
 | Project | What it is | Status |
 |---|---|---|
 | [**Antigravity Quick Switcher**](https://github.com/itsatnorz/antigravity-quick-switcher) | Native C++20 / Win32 account switcher and quota monitor for Google Antigravity IDE. Local-first, careful state handling, backups and rollback. | [v1.0.0](https://github.com/itsatnorz/antigravity-quick-switcher/releases/tag/v1.0.0) 🦆 |
-| [**SubHardener**](https://github.com/itsatnorz/SubHardener) | Desktop app for hardcoding Persian subtitles into video, for Windows and Ubuntu. | [v1.3.0](https://github.com/itsatnorz/SubHardener/releases/tag/v1.3.0) 🦆 |
+| [**SubHardener**](https://github.com/itsatnorz/SubHardener) | Rust / Tauri desktop app for burning Persian subtitles into video on Windows and Ubuntu. Offline FFmpeg & Vazirmatn. | [v1.3.0](https://github.com/itsatnorz/SubHardener/releases/tag/v1.3.0) 🦆 |
 
 ### How I work
 
